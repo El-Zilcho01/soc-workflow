@@ -1,12 +1,11 @@
 ---
 name: controlled-language
-description: Canonical controlled-language writing rules (adapted from ASD-STE100 Simplified Technical English, the Federal Plain Language Guidelines, and ICD 203 calibrated confidence) shared by /generate-report and the tech-writer agent — global prose rules, STRICT rules for procedures, NARRATIVE rules for summaries, the calibrated evidence vocabulary, the one-term-per-concept vocabulary table, and how to run the ste_lint.py / Vale checks. Load before drafting or editing any report, write-up, SOP, memo, or other professional text.
+description: Canonical controlled-language writing rules (adapted from ASD-STE100 Simplified Technical English, the Federal Plain Language Guidelines, and ICD 203 calibrated confidence) used by /generate-report — global prose rules, STRICT rules for procedures, NARRATIVE rules for summaries, the calibrated evidence vocabulary, the one-term-per-concept vocabulary table, and how to run the ste_lint.py / Vale checks. Load before drafting or editing any report, write-up, SOP, memo, or other professional text.
 ---
 
 # Controlled language — the canonical writing rules
 
-This file is the **single source of truth** for writing style. `/generate-report` and the
-`tech-writer` agent both apply it; do not copy these rules into another file — point here.
+This file is the **single source of truth** for writing style. `/generate-report` applies it; do not copy these rules into another file — point here.
 Edit a rule here and every consumer picks it up.
 
 Sources: ASD-STE100 Simplified Technical English (writing rules, not the full approved-word

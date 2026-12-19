@@ -17,7 +17,7 @@ Before running **any** scan or active recon (mcpwn tools: `nmap_scan`, `gobuster
 - **Standalone CLIs** (nuclei, subfinder, httpx, gobuster, ffuf): update via
   `go install ...@latest` into `~/go/bin`, then `sudo install -m0755` into `/usr/local/bin`
   (which precedes `/usr/bin` on PATH). Run `nuclei -update-templates` after updating nuclei.
-- **`vale`** (advisory prose linter for reports/`tech-writer`; config
+- **`vale`** (advisory prose linter for reports; config
   `~/SOC/report-templates/vale/.vale.ini`): go-installed from `github.com/vale-cli/vale/v3/cmd/vale`
   (the old `errata-ai` module path fails). Needs Go ≥ 1.25.7 — the toolchain auto-switches. Its
   style packages refresh with `vale --config <ini> sync`. Both are handled by `preflight-update.sh`.

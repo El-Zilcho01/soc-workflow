@@ -1,9 +1,9 @@
-# Claude Code skills & agents
+# Claude Code cybersecurity skills & agents
 
-Personal Claude Code agents and skills for security / SOC workflows.
+Personal Claude Code agents and skills for cybersecurity / SOC workflows.
 
 - `agents/` — subagent definitions (blue-team, red-team, purple-team, detection-engineering,
-  log-analysis, malware-forensics, doc-review, tech-writer, soc-tutor, host-hardening, news-agent)
+  log-analysis, malware-forensics, soc-tutor)
 - `commands/` — slash-command skills (`setup-soc`, `scan-subnet`, `osint-recon`,
   `validate-logs`, `generate-report`)
 - `skills/` — `soc-tooling-notes`, `controlled-language`
